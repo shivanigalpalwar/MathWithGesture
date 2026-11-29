@@ -1,0 +1,10 @@
+
+streamlit
+opencv-python-headless
+cvzone
+numpy<2
+mediapipe
+av
+Pillow
+google-genai
+streamlit-webrtc
